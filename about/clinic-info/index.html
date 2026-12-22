@@ -593,6 +593,27 @@
   gtag('config', 'G-SC9N61Q4C7');
   gtag('config', 'AW-1042391819');
 </script>
+<style>
+.fc{display:flex;flex-direction:column}
+.fc-row{display:grid;grid-template-columns:1fr 64px 76px;align-items:baseline;font-size:15.5px;color:var(--ink-soft);padding:8px 0;border-top:1px solid var(--line)}
+.fc-row>:nth-child(n+2){text-align:right;font-variant-numeric:tabular-nums}
+.fc-head{border-top:0;padding:0 0 6px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.05em;color:var(--ink-faint)}
+.fc-head span:last-child{color:var(--warm-deep)}
+.fc-l small{display:block;font-size:12.5px;color:var(--ink-faint);margin-top:2px}
+.fc-l small{white-space:nowrap}
+.fc-old{color:var(--ink-faint)}
+.fc-new{color:var(--warm-deep);font-weight:600}
+.same .fc-new{color:var(--ink-faint);font-weight:400}
+.fc-key{color:var(--warm-deep);font-weight:600}
+.fee-tier .fc-row{grid-template-columns:1fr 50px 54px;font-size:14px}
+.fee-tier .fc-head{font-size:11.5px}
+.fc-herb .fc-row{grid-template-columns:1fr 92px 96px}
+.fc-gst{font-style:normal;font-weight:400;font-size:12px;white-space:nowrap}
+.fc-foot{font-size:14px;color:var(--ink-faint);margin:18px 0 0}
+.ci-hero p.fc-notice{max-width:none;margin:22px 0 28px;font-size:15.5px;line-height:1.6;color:var(--ink-soft)}
+.fc-notice a{color:var(--warm-deep);text-underline-offset:3px;white-space:nowrap}
+@media(max-width:900px){.fee-tier .fc-row{grid-template-columns:1fr 64px 76px;font-size:15px}}
+</style>
 </head>
 <body>
 
@@ -784,6 +805,7 @@
           Insurance
         </a>
       </nav>
+      <p class="fc-notice"><b class="fc-key">New fees from January 1, 2027.</b> See what is changing before your next visit. <a href="#service-fees">Compare fees</a></p>
     </div>
   </section>
 </div>
@@ -868,104 +890,25 @@
 
 <!-- SERVICE FEES -->
 <div class="chapter-band chapter-bg">
-  <section class="section" id="service-fees" style="padding:56px 0 60px;">
-    <div class="wrap">
-      <div class="section-head">
-        <span class="eyebrow">SERVICE FEES</span>
-        <h2>What treatment costs</h2>
-        <p>Package pricing is shown as your per-session rate, with the pay-as-you-go total in brackets for comparison.</p>
-      </div>
-      <div class="fee-grid">
-        <div class="fee-card">
-          <h3>Initial Evaluation</h3>
-          <p class="fee-sub">A conversation and assessment — no treatment included.</p>
-          <div class="fee-lines">
-            <div class="fee-line"><span>Up to 30 min</span><strong>$65</strong></div>
-          </div>
-        </div>
-        <div class="fee-card">
-          <h3>Internal Medicine Acupuncture</h3>
-          <p class="fee-sub">Traditional acupuncture with TDP heat lamp therapy.</p>
-          <div class="fee-lines">
-            <div class="fee-line"><span>Initial visit</span><strong>$135</strong></div>
-            <div class="fee-line"><span>Follow-up</span><strong>$115</strong></div>
-            <div class="fee-line"><span>5-session package</span><strong>$550</strong><span class="save">($595 pay-as-you-go)</span></div>
-            <div class="fee-line"><span>10-session package</span><strong>$1,050</strong><span class="save">($1,170 pay-as-you-go)</span></div>
-          </div>
-        </div>
-        <div class="fee-card">
-          <h3>Pain Management Complex Acupuncture</h3>
-          <p class="fee-sub">Traditional + electro-acupuncture and trigger-point work, with TDP. May include fire cupping, hot-stone massage, or tui-na.</p>
-          <div class="fee-lines">
-            <div class="fee-line"><span>Initial visit</span><strong>$155</strong></div>
-            <div class="fee-line"><span>Follow-up</span><strong>$135</strong></div>
-            <div class="fee-line"><span>5-session package</span><strong>$650</strong><span class="save">($695 pay-as-you-go)</span></div>
-            <div class="fee-line"><span>10-session package</span><strong>$1,250</strong><span class="save">($1,370 pay-as-you-go)</span></div>
-          </div>
-        </div>
-        <div class="fee-card">
-          <h3>Herbal Medicine</h3>
-          <p class="fee-sub">Custom powder formula, prescribed after an initial consultation.</p>
-          <div class="fee-lines">
-            <div class="fee-line"><span>Initial consultation</span><strong>$65</strong></div>
-            <div class="fee-line"><span>Powder — per day</span><strong>$17</strong></div>
-            <div class="fee-line"><span>Powder — per week</span><strong>$105</strong></div>
-            <div class="fee-line"><span>Powder — 4 weeks</span><strong>$400</strong></div>
-          </div>
-        </div>
-        <div class="fee-card fee-card--wide">
-          <h3>Facial Rejuvenation</h3>
-          <p class="fee-sub">Essential facial acupuncture, or AMTS (Auto Microneedle Therapy System) for a more intensive course.</p>
-          <div class="fee-tier-grid">
-            <div class="fee-tier">
-              <h4>Essential &amp; AMTS</h4>
-              <div class="fee-lines">
-                <div class="fee-line"><span>Initial</span><strong>$175</strong></div>
-                <div class="fee-line"><span>Follow-up</span><strong>$155</strong></div>
-                <div class="fee-line"><span>5-session</span><strong>$750</strong><span class="save">($795 pay-as-you-go)</span></div>
-                <div class="fee-line"><span>10-session</span><strong>$1,450</strong><span class="save">($1,570 pay-as-you-go)</span></div>
-              </div>
-            </div>
-            <div class="fee-tier">
-              <h4>Signature</h4>
-              <div class="fee-lines">
-                <div class="fee-line"><span>Initial</span><strong>$220</strong></div>
-                <div class="fee-line"><span>Follow-up</span><strong>$200</strong></div>
-                <div class="fee-line"><span>5-session</span><strong>$950</strong></div>
-                <div class="fee-line"><span>10-session</span><strong>$1,850</strong></div>
-              </div>
-            </div>
-            <div class="fee-tier">
-              <h4>Prestige</h4>
-              <div class="fee-lines">
-                <div class="fee-line"><span>Initial</span><strong>$320</strong></div>
-                <div class="fee-line"><span>Follow-up</span><strong>$300</strong></div>
-                <div class="fee-line"><span>5-session</span><strong>$1,475</strong></div>
-                <div class="fee-line"><span>10-session</span><strong>$2,820</strong></div>
-              </div>
-            </div>
-            <div class="fee-tier">
-              <h4>Acne Special Care</h4>
-              <div class="fee-lines">
-                <div class="fee-line"><span>Initial</span><strong>$220</strong></div>
-                <div class="fee-line"><span>Follow-up</span><strong>$200</strong></div>
-                <div class="fee-line"><span>5-session</span><strong>$950</strong></div>
-                <div class="fee-line"><span>10-session</span><strong>$1,850</strong></div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <div class="fee-card">
-          <h3>Cupping Therapy</h3>
-          <p class="fee-sub">Myofascial decompression to release tight, restricted tissue.</p>
-          <div class="fee-lines">
-            <div class="fee-line"><span>Initial visit</span><strong>$115</strong></div>
-            <div class="fee-line"><span>Follow-up</span><strong>$95</strong></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+  <section class="section" id="service-fees" style="padding:56px 0 60px;"><div class="wrap">
+<div class="section-head" style="max-width:680px"><span class="eyebrow">SERVICE FEES</span><h2>What treatment costs</h2>
+<p>Our fees will be adjusted on <b class="fc-key">January 1, 2027</b>. Current and new fees are shown side by side. Visits up to December 31, 2026 are charged at the 2026 fee.</p></div>
+<div class="fee-grid">
+<div class="fee-card"><h3>Initial Evaluation</h3><p class="fee-sub">A conversation and assessment, up to 30 min. No treatment included.</p><div class="fc"><div class="fc-row fc-head"><span></span><span>2026</span><span>2027</span></div><div class="fc-row"><span class="fc-l">Evaluation</span><span class="fc-old">$65</span><strong class="fc-new">$70</strong></div></div></div>
+<div class="fee-card"><h3>Cupping Therapy</h3><p class="fee-sub">Myofascial decompression to release tight, restricted tissue.</p><div class="fc"><div class="fc-row fc-head"><span></span><span>2026</span><span>2027</span></div><div class="fc-row"><span class="fc-l">Initial visit</span><span class="fc-old">$115</span><strong class="fc-new">$120</strong></div><div class="fc-row"><span class="fc-l">Follow-up</span><span class="fc-old">$95</span><strong class="fc-new">$100</strong></div></div></div>
+<div class="fee-card"><h3>Internal Medicine Acupuncture</h3><p class="fee-sub">Traditional acupuncture with TDP heat lamp therapy.</p><div class="fc"><div class="fc-row fc-head"><span></span><span>2026</span><span>2027</span></div><div class="fc-row"><span class="fc-l">Initial visit</span><span class="fc-old">$135</span><strong class="fc-new">$140</strong></div><div class="fc-row"><span class="fc-l">Follow-up</span><span class="fc-old">$115</span><strong class="fc-new">$120</strong></div><div class="fc-row"><span class="fc-l">5-session package<small>$600 pay-as-you-go</small></span><span class="fc-old">$550</span><strong class="fc-new">$575</strong></div><div class="fc-row"><span class="fc-l">10-session package<small>$1,200 pay-as-you-go</small></span><span class="fc-old">$1,050</span><strong class="fc-new">$1,100</strong></div></div></div>
+<div class="fee-card"><h3>Pain Management Complex Acupuncture</h3><p class="fee-sub">Traditional + electro-acupuncture and trigger-point work, with TDP. May include fire cupping, hot-stone massage, or tui-na.</p><div class="fc"><div class="fc-row fc-head"><span></span><span>2026</span><span>2027</span></div><div class="fc-row same"><span class="fc-l">Initial visit</span><span class="fc-old">$155</span><strong class="fc-new">$155</strong></div><div class="fc-row"><span class="fc-l">Follow-up</span><span class="fc-old">$135</span><strong class="fc-new">$140</strong></div><div class="fc-row"><span class="fc-l">5-session package<small>$700 pay-as-you-go</small></span><span class="fc-old">$650</span><strong class="fc-new">$675</strong></div><div class="fc-row"><span class="fc-l">10-session package<small>$1,400 pay-as-you-go</small></span><span class="fc-old">$1,250</span><strong class="fc-new">$1,300</strong></div></div></div>
+<div class="fee-card fee-card--wide"><h3>Facial Rejuvenation</h3><p class="fee-sub">Essential facial acupuncture, or AMTS (Auto Microneedle Therapy System) for a more intensive course.</p><div class="fee-tier-grid">
+<div class="fee-tier"><h4>Essential &amp; AMTS</h4><div class="fc"><div class="fc-row fc-head"><span></span><span>2026</span><span>2027</span></div><div class="fc-row"><span class="fc-l">Initial</span><span class="fc-old">$175</span><strong class="fc-new">$180</strong></div><div class="fc-row"><span class="fc-l">Follow-up</span><span class="fc-old">$155</span><strong class="fc-new">$160</strong></div><div class="fc-row"><span class="fc-l">5-session<small>$800 pay-as-you-go</small></span><span class="fc-old">$750</span><strong class="fc-new">$775</strong></div><div class="fc-row"><span class="fc-l">10-session<small>$1,600 pay-as-you-go</small></span><span class="fc-old">$1,450</span><strong class="fc-new">$1,500</strong></div></div></div>
+<div class="fee-tier"><h4>Signature</h4><div class="fc"><div class="fc-row fc-head"><span></span><span>2026</span><span>2027</span></div><div class="fc-row same"><span class="fc-l">Initial</span><span class="fc-old">$220</span><strong class="fc-new">$220</strong></div><div class="fc-row same"><span class="fc-l">Follow-up</span><span class="fc-old">$200</span><strong class="fc-new">$200</strong></div><div class="fc-row"><span class="fc-l">5-session</span><span class="fc-old">$950</span><strong class="fc-new">$970</strong></div><div class="fc-row"><span class="fc-l">10-session</span><span class="fc-old">$1,850</span><strong class="fc-new">$1,900</strong></div></div></div>
+<div class="fee-tier"><h4>Prestige</h4><div class="fc"><div class="fc-row fc-head"><span></span><span>2026</span><span>2027</span></div><div class="fc-row same"><span class="fc-l">Initial</span><span class="fc-old">$320</span><strong class="fc-new">$320</strong></div><div class="fc-row same"><span class="fc-l">Follow-up</span><span class="fc-old">$300</span><strong class="fc-new">$300</strong></div><div class="fc-row same"><span class="fc-l">5-session</span><span class="fc-old">$1,475</span><strong class="fc-new">$1,475</strong></div><div class="fc-row"><span class="fc-l">10-session</span><span class="fc-old">$2,820</span><strong class="fc-new">$2,900</strong></div></div></div>
+<div class="fee-tier"><h4>Acne Special Care</h4><div class="fc"><div class="fc-row fc-head"><span></span><span>2026</span><span>2027</span></div><div class="fc-row same"><span class="fc-l">Initial</span><span class="fc-old">$220</span><strong class="fc-new">$220</strong></div><div class="fc-row same"><span class="fc-l">Follow-up</span><span class="fc-old">$200</span><strong class="fc-new">$200</strong></div><div class="fc-row"><span class="fc-l">5-session</span><span class="fc-old">$950</span><strong class="fc-new">$970</strong></div><div class="fc-row"><span class="fc-l">10-session</span><span class="fc-old">$1,850</span><strong class="fc-new">$1,900</strong></div></div></div>
+</div></div>
+<div class="fee-card fc-herb"><h3>Herbal Medicine</h3><p class="fee-sub">Custom powder formula, prescribed after an initial consultation.</p><div class="fc"><div class="fc-row fc-head"><span></span><span>2026</span><span>2027</span></div><div class="fc-row"><span class="fc-l">Initial consultation</span><span class="fc-old">$65</span><strong class="fc-new">$70</strong></div><div class="fc-row"><span class="fc-l">Powder, per day</span><span class="fc-old">$17 <i class="fc-gst">+ GST</i></span><strong class="fc-new">$18 <i class="fc-gst">+ GST</i></strong></div><div class="fc-row"><span class="fc-l">Powder, per week</span><span class="fc-old">$105 <i class="fc-gst">+ GST</i></span><strong class="fc-new">$115 <i class="fc-gst">+ GST</i></strong></div><div class="fc-row"><span class="fc-l">Powder, 4 weeks</span><span class="fc-old">$400 <i class="fc-gst">+ GST</i></span><strong class="fc-new">$420 <i class="fc-gst">+ GST</i></strong></div></div></div>
+<div class="fee-card"><h3>ICBC Acupuncture</h3><p class="fee-sub">Up to 45 min. A valid ICBC claim number is required.</p><div class="fc"><div class="fc-row fc-head"><span></span><span>2026</span><span>2027</span></div><div class="fc-row same"><span class="fc-l">User fee</span><span class="fc-old">$0</span><strong class="fc-new">$0</strong></div></div></div>
+</div>
+<p class="fc-foot">Pay-as-you-go totals are based on 2027 follow-up fees. 2027 prices shown in grey are unchanged.</p>
+</div></section>
 </div>
 
 <!-- PAYMENT METHODS -->
